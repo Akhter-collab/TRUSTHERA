@@ -1,0 +1,6 @@
+{
+  "name": "TrustThera Pharmaceuticals Pvt. Ltd.",
+  "description": "Advancing global healthcare through pharmaceutical innovation, WHO-GMP compliant manufacturing, stringent quality assurance, and accessible medicines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
